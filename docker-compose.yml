@@ -1,0 +1,7 @@
+services:
+  pode:
+    build: .
+    container_name: PSmyIP
+    ports:
+      - "80:80"
+
